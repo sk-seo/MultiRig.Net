@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- MultiRig.Net language file: Українська. Structure: menu MultiRig -> Language -> Export language template. -->
+<Language code="uk" name="Українська" author="Klaus Schrödl, DF6NP" version="1">
+  <String key="Menu.MultiRig">&amp;MultiRig</String>
+  <String key="Menu.Language">&amp;Мова</String>
+  <String key="Menu.ExportTemplate">&amp;Експортувати шаблон мови...</String>
+  <String key="Menu.Theme">&amp;Вигляд</String>
+  <String key="Theme.Light">&amp;Світла</String>
+  <String key="Theme.Dark">&amp;Темна</String>
+  <String key="Theme.System">Налаштування &amp;Windows</String>
+  <String key="Menu.RigFolder">Відкрити теку файлів &amp;радіостанцій</String>
+  <String key="Menu.SettingsFile">Відкрити файл &amp;налаштувань</String>
+  <String key="Menu.LogFile">Відкрити файл &amp;журналу</String>
+  <String key="Menu.Close">&amp;Закрити</String>
+  <String key="Menu.Help">&amp;Довідка</String>
+  <String key="Menu.About">&amp;Про програму...</String>
+  <String key="Main.RigName">Назва</String>
+  <String key="Main.RigType">Тип радіостанції</String>
+  <String key="Main.Port">Порт</String>
+  <String key="Main.Poll">Інтервал опитування, мс</String>
+  <String key="Main.Timeout">Тайм-аут, мс</String>
+  <String key="Main.BaudRate">Швидкість, бод</String>
+  <String key="Main.DataBits">Біти даних</String>
+  <String key="Main.Parity">Парність</String>
+  <String key="Main.StopBits">Стопові біти</String>
+  <String key="Main.Rts">RTS</String>
+  <String key="Main.Dtr">DTR</String>
+  <String key="Parity.None">Немає</String>
+  <String key="Parity.Odd">Непарна</String>
+  <String key="Parity.Even">Парна</String>
+  <String key="Parity.Mark">Mark</String>
+  <String key="Parity.Space">Space</String>
+  <String key="Line.Low">Низький</String>
+  <String key="Line.High">Високий</String>
+  <String key="Line.Handshake">Handshake</String>
+  <String key="Port.NotPresent">{0} (відсутній)</String>
+  <String key="Column.Rig">Радіостанція</String>
+  <String key="Column.Name">Назва</String>
+  <String key="Column.Type">Тип</String>
+  <String key="Column.Port">Порт</String>
+  <String key="Column.Status">Стан</String>
+  <String key="Column.Frequency">Частота</String>
+  <String key="Column.Mode">Режим</String>
+  <String key="Column.Split">Split</String>
+  <String key="Main.RigFiles">Файли радіостанцій: {0} завантажено з {1}</String>
+  <String key="Main.RigFilesFaulty">, {0} з помилками</String>
+  <String key="Main.ErrorList">Список помилок...</String>
+  <String key="Main.Clients">Підключені клієнти: {0}</String>
+  <String key="Button.Ok">&amp;OK</String>
+  <String key="Button.Apply">&amp;Застосувати</String>
+  <String key="Button.Cancel">&amp;Скасувати</String>
+  <String key="Button.Donate">&amp;Підтримати (PayPal)...</String>
+  <String key="Donate.Text">Я розробляю та підтримую MultiRig.Net у вільний час і надаю його безкоштовно.
+Якщо програма вам подобається, я буду радий добровільній підтримці.</String>
+  <String key="Splash.Title">MultiRig.Net запускається</String>
+  <String key="Splash.Finishing">Завершення</String>
+  <String key="About.Title">Про MultiRig.Net</String>
+  <String key="About.Version">Версія {0}  (64 біт)</String>
+  <String key="About.Credit1">OmniRig © 2003 Alex Shovkoplyas, VE3NEA</String>
+  <String key="About.Credit2">OmniRig 2.1 © 2020 Stephan Andratsch, за підтримки HB9RYZ</String>
+  <String key="About.Credit3">MultiRig.Net (порт на C#) © 2026 Klaus Schrödl, DF6NP</String>
+  <String key="About.License">Безкоштовна програма, ліцензія: GNU General Public License v3 (GPL-3.0-or-later)</String>
+  <String key="Message.ComRegisterFailed">Не вдалося зареєструвати COM-сервер:
+{0}</String>
+  <String key="Message.Registered">MultiRig.Net зареєстровано як COM-сервер, сумісний з OmniRig 2.1:
+{0}</String>
+  <String key="Message.Unregistered">Реєстрацію MultiRig.Net видалено.</String>
+  <String key="Message.RegisterError">Помилка реєстрації:
+{0}</String>
+  <String key="Message.RunAsAdmin">Запустіть командний рядок від імені адміністратора.</String>
+  <String key="Language.ErrorTitle">MultiRig.Net - мовні файли</String>
+  <String key="Language.FilesWithErrors">Наступні мовні файли містять помилки й не були завантажені:</String>
+  <String key="Language.Fallback">Мова "{0}" недоступна. Використовується англійська.</String>
+  <String key="Language.ExportTitle">Експорт шаблону мови</String>
+  <String key="Language.TemplateSaved">Шаблон мови збережено:
+{0}
+
+Змініть код і назву в рядку &lt;Language&gt;, перекладіть тексти й збережіть файл у теці Languages. Його буде завантажено під час наступного запуску.</String>
+</Language>

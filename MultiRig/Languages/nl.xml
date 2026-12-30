@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- MultiRig.Net language file: Nederlands. Translation not yet reviewed by a native speaker - corrections welcome. -->
+<Language code="nl" name="Nederlands" author="MultiRig.Net" version="1">
+  <String key="Menu.MultiRig">&amp;MultiRig</String>
+  <String key="Menu.Language">&amp;Taal</String>
+  <String key="Menu.ExportTemplate">Taalsjabloon &amp;exporteren...</String>
+  <String key="Menu.Theme">&amp;Weergave</String>
+  <String key="Theme.Light">&amp;Licht</String>
+  <String key="Theme.Dark">&amp;Donker</String>
+  <String key="Theme.System">&amp;Windows-instelling</String>
+  <String key="Menu.RigFolder">Map met &amp;rig-bestanden openen</String>
+  <String key="Menu.SettingsFile">&amp;Instellingenbestand openen</String>
+  <String key="Menu.LogFile">&amp;Logbestand openen</String>
+  <String key="Menu.Close">&amp;Sluiten</String>
+  <String key="Menu.Help">&amp;Help</String>
+  <String key="Menu.About">&amp;Info...</String>
+  <String key="Main.RigName">Naam</String>
+  <String key="Main.RigType">Rig-type</String>
+  <String key="Main.Port">Poort</String>
+  <String key="Main.Poll">Pollinterval, ms</String>
+  <String key="Main.Timeout">Time-out, ms</String>
+  <String key="Main.BaudRate">Baudrate</String>
+  <String key="Main.DataBits">Databits</String>
+  <String key="Main.Parity">Pariteit</String>
+  <String key="Main.StopBits">Stopbits</String>
+  <String key="Main.Rts">RTS</String>
+  <String key="Main.Dtr">DTR</String>
+  <String key="Parity.None">Geen</String>
+  <String key="Parity.Odd">Oneven</String>
+  <String key="Parity.Even">Even</String>
+  <String key="Parity.Mark">Mark</String>
+  <String key="Parity.Space">Space</String>
+  <String key="Line.Low">Laag</String>
+  <String key="Line.High">Hoog</String>
+  <String key="Line.Handshake">Handshake</String>
+  <String key="Port.NotPresent">{0} (niet aanwezig)</String>
+  <String key="Column.Rig">Rig</String>
+  <String key="Column.Name">Naam</String>
+  <String key="Column.Type">Type</String>
+  <String key="Column.Port">Poort</String>
+  <String key="Column.Status">Status</String>
+  <String key="Column.Frequency">Frequentie</String>
+  <String key="Column.Mode">Modus</String>
+  <String key="Column.Split">Split</String>
+  <String key="Main.RigFiles">Rig-bestanden: {0} geladen uit {1}</String>
+  <String key="Main.RigFilesFaulty">, {0} foutief</String>
+  <String key="Main.ErrorList">Foutenlijst...</String>
+  <String key="Main.Clients">Verbonden clients: {0}</String>
+  <String key="Button.Ok">&amp;OK</String>
+  <String key="Button.Apply">&amp;Toepassen</String>
+  <String key="Button.Cancel">&amp;Annuleren</String>
+  <String key="Button.Donate">&amp;Doneren (PayPal)...</String>
+  <String key="Donate.Text">
+		Ik ontwikkel en onderhoud MultiRig.Net in mijn vrije tijd en stel het gratis beschikbaar.
+		Als je de software goed vindt, stel ik een vrijwillige bijdrage zeer op prijs.
+	</String>
+  <String key="Splash.Title">MultiRig.Net wordt gestart</String>
+  <String key="Splash.Finishing">Afronden</String>
+  <String key="About.Title">Over MultiRig.Net</String>
+  <String key="About.Version">Versie {0}  (64-bit)</String>
+  <String key="About.Credit1">OmniRig © 2003 Alex Shovkoplyas, VE3NEA</String>
+  <String key="About.Credit2">OmniRig 2.1 © 2020 Stephan Andratsch, gesponsord door HB9RYZ</String>
+  <String key="About.Credit3">MultiRig.Net (C#-port) © 2026 Klaus Schrödl, DF6NP</String>
+  <String key="About.License">Vrije software, licentie: GNU General Public License v3 of later (GPL)</String>
+  <String key="Message.ComRegisterFailed">De COM-server kon niet worden geregistreerd:
+{0}</String>
+  <String key="Message.Registered">MultiRig.Net is geregistreerd als OmniRig 2.1 COM-server:
+{0}</String>
+  <String key="Message.Unregistered">De registratie van MultiRig.Net is verwijderd.</String>
+  <String key="Message.RegisterError">Registratie mislukt:
+{0}</String>
+  <String key="Message.RunAsAdmin">Start de opdrachtprompt als administrator.</String>
+  <String key="Language.ErrorTitle">MultiRig.Net - taalbestanden</String>
+  <String key="Language.FilesWithErrors">De volgende taalbestanden bevatten fouten en zijn niet geladen:</String>
+  <String key="Language.Fallback">De taal "{0}" is niet beschikbaar. In plaats daarvan wordt Engels gebruikt.</String>
+  <String key="Language.ExportTitle">Taalsjabloon exporteren</String>
+  <String key="Language.TemplateSaved">Het taalsjabloon is opgeslagen:
+{0}
+
+Wijzig code en naam in de regel &lt;Language&gt;, vertaal de teksten en sla het bestand op in de map Languages. Het wordt bij de volgende start geladen.</String>
+</Language>

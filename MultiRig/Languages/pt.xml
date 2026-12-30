@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- MultiRig.Net language file: Português (redação neutra, compreensível no Brasil e em Portugal). Structure: menu MultiRig -> Language -> Export language template. -->
+<Language code="pt" name="Português" author="Klaus Schrödl, DF6NP" version="1">
+  <String key="Menu.MultiRig">&amp;MultiRig</String>
+  <String key="Menu.Language">&amp;Idioma</String>
+  <String key="Menu.ExportTemplate">&amp;Exportar modelo de idioma...</String>
+  <String key="Menu.Theme">&amp;Aparência</String>
+  <String key="Theme.Light">&amp;Claro</String>
+  <String key="Theme.Dark">&amp;Escuro</String>
+  <String key="Theme.System">Configuração do &amp;Windows</String>
+  <String key="Menu.RigFolder">Abrir pasta dos arquivos de &amp;rádio</String>
+  <String key="Menu.SettingsFile">Abrir arquivo de &amp;configurações</String>
+  <String key="Menu.LogFile">Abrir arquivo de &amp;log</String>
+  <String key="Menu.Close">&amp;Fechar</String>
+  <String key="Menu.Help">A&amp;juda</String>
+  <String key="Menu.About">&amp;Sobre...</String>
+  <String key="Main.RigName">Nome</String>
+  <String key="Main.RigType">Tipo de rádio</String>
+  <String key="Main.Port">Porta</String>
+  <String key="Main.Poll">Intervalo de consulta, ms</String>
+  <String key="Main.Timeout">Tempo limite, ms</String>
+  <String key="Main.BaudRate">Taxa de transmissão (baud)</String>
+  <String key="Main.DataBits">Bits de dados</String>
+  <String key="Main.Parity">Paridade</String>
+  <String key="Main.StopBits">Bits de parada</String>
+  <String key="Main.Rts">RTS</String>
+  <String key="Main.Dtr">DTR</String>
+  <String key="Parity.None">Nenhuma</String>
+  <String key="Parity.Odd">Ímpar</String>
+  <String key="Parity.Even">Par</String>
+  <String key="Parity.Mark">Marca</String>
+  <String key="Parity.Space">Espaço</String>
+  <String key="Line.Low">Baixo</String>
+  <String key="Line.High">Alto</String>
+  <String key="Line.Handshake">Handshake</String>
+  <String key="Port.NotPresent">{0} (não presente)</String>
+  <String key="Column.Rig">Rádio</String>
+  <String key="Column.Name">Nome</String>
+  <String key="Column.Type">Tipo</String>
+  <String key="Column.Port">Porta</String>
+  <String key="Column.Status">Status</String>
+  <String key="Column.Frequency">Frequência</String>
+  <String key="Column.Mode">Modo</String>
+  <String key="Column.Split">Split</String>
+  <String key="Main.RigFiles">Arquivos de rádio: {0} carregados de {1}</String>
+  <String key="Main.RigFilesFaulty">, {0} com erro</String>
+  <String key="Main.ErrorList">Lista de erros...</String>
+  <String key="Main.Clients">Clientes conectados: {0}</String>
+  <String key="Button.Ok">&amp;OK</String>
+  <String key="Button.Apply">&amp;Aplicar</String>
+  <String key="Button.Cancel">&amp;Cancelar</String>
+  <String key="Button.Donate">&amp;Doar (PayPal)...</String>
+  <String key="Donate.Text">Desenvolvo e mantenho o MultiRig.Net no meu tempo livre e o disponibilizo gratuitamente.
+Se você gostar do software, ficarei feliz com uma contribuição voluntária.</String>
+  <String key="Splash.Title">O MultiRig.Net está iniciando</String>
+  <String key="Splash.Finishing">Concluindo</String>
+  <String key="About.Title">Sobre o MultiRig.Net</String>
+  <String key="About.Version">Versão {0}  (64 bits)</String>
+  <String key="About.Credit1">OmniRig © 2003 Alex Shovkoplyas, VE3NEA</String>
+  <String key="About.Credit2">OmniRig 2.1 © 2020 Stephan Andratsch, patrocinado por HB9RYZ</String>
+  <String key="About.Credit3">MultiRig.Net (versão em C#) © 2026 Klaus Schrödl, DF6NP</String>
+  <String key="About.License">Freeware, licença: GNU General Public License v3 (GPL-3.0-or-later)</String>
+  <String key="Message.ComRegisterFailed">Não foi possível registrar o servidor COM:
+{0}</String>
+  <String key="Message.Registered">O MultiRig.Net foi registrado como servidor COM compatível com o OmniRig 2.1:
+{0}</String>
+  <String key="Message.Unregistered">O registro do MultiRig.Net foi removido.</String>
+  <String key="Message.RegisterError">Falha no registro:
+{0}</String>
+  <String key="Message.RunAsAdmin">Execute o prompt de comando como administrador.</String>
+  <String key="Language.ErrorTitle">MultiRig.Net - arquivos de idioma</String>
+  <String key="Language.FilesWithErrors">Os seguintes arquivos de idioma contêm erros e não foram carregados:</String>
+  <String key="Language.Fallback">O idioma "{0}" não está disponível. Será usado o inglês.</String>
+  <String key="Language.ExportTitle">Exportar modelo de idioma</String>
+  <String key="Language.TemplateSaved">O modelo de idioma foi salvo:
+{0}
+
+Altere o código e o nome na linha &lt;Language&gt;, traduza os textos e salve o arquivo na pasta Languages. Ele será carregado na próxima inicialização.</String>
+</Language>

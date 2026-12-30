@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- MultiRig.Net language file: Français. Translation not yet reviewed by a native speaker - corrections welcome. -->
+<Language code="fr" name="Français" author="MultiRig.Net" version="1">
+  <String key="Menu.MultiRig">&amp;MultiRig</String>
+  <String key="Menu.Language">&amp;Langue</String>
+  <String key="Menu.ExportTemplate">&amp;Exporter un modèle de langue...</String>
+  <String key="Menu.Theme">&amp;Apparence</String>
+  <String key="Theme.Light">&amp;Clair</String>
+  <String key="Theme.Dark">&amp;Sombre</String>
+  <String key="Theme.System">Paramètre &amp;Windows</String>
+  <String key="Menu.RigFolder">Ouvrir le dossier des fichiers &amp;rig</String>
+  <String key="Menu.SettingsFile">Ouvrir le fichier de &amp;paramètres</String>
+  <String key="Menu.LogFile">Ouvrir le &amp;journal</String>
+  <String key="Menu.Close">&amp;Fermer</String>
+  <String key="Menu.Help">&amp;Aide</String>
+  <String key="Menu.About">&amp;À propos...</String>
+  <String key="Main.RigName">Nom</String>
+  <String key="Main.RigType">Type de rig</String>
+  <String key="Main.Port">Port</String>
+  <String key="Main.Poll">Intervalle d'interrogation, ms</String>
+  <String key="Main.Timeout">Délai d'attente, ms</String>
+  <String key="Main.BaudRate">Débit (bauds)</String>
+  <String key="Main.DataBits">Bits de données</String>
+  <String key="Main.Parity">Parité</String>
+  <String key="Main.StopBits">Bits d'arrêt</String>
+  <String key="Main.Rts">RTS</String>
+  <String key="Main.Dtr">DTR</String>
+  <String key="Parity.None">Aucune</String>
+  <String key="Parity.Odd">Impaire</String>
+  <String key="Parity.Even">Paire</String>
+  <String key="Parity.Mark">Mark</String>
+  <String key="Parity.Space">Space</String>
+  <String key="Line.Low">Bas</String>
+  <String key="Line.High">Haut</String>
+  <String key="Line.Handshake">Handshake</String>
+  <String key="Port.NotPresent">{0} (absent)</String>
+  <String key="Column.Rig">Rig</String>
+  <String key="Column.Name">Nom</String>
+  <String key="Column.Type">Type</String>
+  <String key="Column.Port">Port</String>
+  <String key="Column.Status">Statut</String>
+  <String key="Column.Frequency">Fréquence</String>
+  <String key="Column.Mode">Mode</String>
+  <String key="Column.Split">Split</String>
+  <String key="Main.RigFiles">Fichiers rig : {0} chargés depuis {1}</String>
+  <String key="Main.RigFilesFaulty">, {0} défectueux</String>
+  <String key="Main.ErrorList">Liste des erreurs...</String>
+  <String key="Main.Clients">Clients connectés : {0}</String>
+  <String key="Button.Ok">&amp;OK</String>
+  <String key="Button.Apply">&amp;Appliquer</String>
+  <String key="Button.Cancel">A&amp;nnuler</String>
+  <String key="Button.Donate">&amp;Faire un don (PayPal)...</String>
+  <String key="Donate.Text">
+		Je développe et maintiens MultiRig.Net sur mon temps libre et le mets gratuitement à disposition.
+		Si ce logiciel vous plaît, un soutien volontaire me fera très plaisir.
+	</String>
+  <String key="Splash.Title">Démarrage de MultiRig.Net</String>
+  <String key="Splash.Finishing">Finalisation</String>
+  <String key="About.Title">À propos de MultiRig.Net</String>
+  <String key="About.Version">Version {0}  (64 bits)</String>
+  <String key="About.Credit1">OmniRig © 2003 Alex Shovkoplyas, VE3NEA</String>
+  <String key="About.Credit2">OmniRig 2.1 © 2020 Stephan Andratsch, sponsorisé par HB9RYZ</String>
+  <String key="About.Credit3">MultiRig.Net (portage C#) © 2026 Klaus Schrödl, DF6NP</String>
+  <String key="About.License">Logiciel libre, licence : GNU General Public License v3 ou ultérieure (GPL)</String>
+  <String key="Message.ComRegisterFailed">Impossible d'enregistrer le serveur COM :
+{0}</String>
+  <String key="Message.Registered">MultiRig.Net a été enregistré comme serveur COM OmniRig 2.1 :
+{0}</String>
+  <String key="Message.Unregistered">L'enregistrement de MultiRig.Net a été supprimé.</String>
+  <String key="Message.RegisterError">Échec de l'enregistrement :
+{0}</String>
+  <String key="Message.RunAsAdmin">Veuillez lancer l'invite de commandes en tant qu'administrateur.</String>
+  <String key="Language.ErrorTitle">MultiRig.Net - fichiers de langue</String>
+  <String key="Language.FilesWithErrors">Les fichiers de langue suivants contiennent des erreurs et n'ont pas été chargés :</String>
+  <String key="Language.Fallback">La langue "{0}" n'est pas disponible. L'anglais est utilisé à la place.</String>
+  <String key="Language.ExportTitle">Exporter un modèle de langue</String>
+  <String key="Language.TemplateSaved">Le modèle de langue a été enregistré :
+{0}
+
+Modifiez le code et le nom dans la ligne &lt;Language&gt;, traduisez les textes et enregistrez le fichier dans le dossier Languages. Il sera chargé au prochain démarrage.</String>
+</Language>
