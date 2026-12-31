@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- MultiRig.Net language file: 日本語 (アクセスキーは Windows の慣例どおり末尾の (&X) 形式). Structure: menu MultiRig -> Language -> Export language template. -->
+<Language code="ja" name="日本語" author="Klaus Schrödl, DF6NP" version="1">
+  <String key="Menu.MultiRig">&amp;MultiRig</String>
+  <String key="Menu.Language">言語(&amp;L)</String>
+  <String key="Menu.ExportTemplate">言語テンプレートのエクスポート(&amp;E)...</String>
+  <String key="Menu.Theme">表示(&amp;A)</String>
+  <String key="Theme.Light">ライト(&amp;L)</String>
+  <String key="Theme.Dark">ダーク(&amp;D)</String>
+  <String key="Theme.System">Windows の設定(&amp;W)</String>
+  <String key="Menu.RigFiles">リグファイルの管理(&amp;M)...</String>
+  <String key="Menu.RigFolder">リグファイルのフォルダーを開く(&amp;R)</String>
+  <String key="Menu.SettingsFile">設定ファイルを開く(&amp;S)</String>
+  <String key="Menu.LogFile">ログファイルを開く(&amp;G)</String>
+  <String key="Menu.Close">閉じる(&amp;C)</String>
+  <String key="Menu.Help">ヘルプ(&amp;H)</String>
+  <String key="Menu.About">バージョン情報(&amp;A)...</String>
+  <String key="Main.RigName">名前</String>
+  <String key="Main.RigType">リグの種類</String>
+  <String key="Main.Port">ポート</String>
+  <String key="Main.Poll">ポーリング間隔 (ms)</String>
+  <String key="Main.Timeout">タイムアウト (ms)</String>
+  <String key="Main.BaudRate">ボーレート</String>
+  <String key="Main.DataBits">データビット</String>
+  <String key="Main.Parity">パリティ</String>
+  <String key="Main.StopBits">ストップビット</String>
+  <String key="Main.Rts">RTS</String>
+  <String key="Main.Dtr">DTR</String>
+  <String key="Parity.None">なし</String>
+  <String key="Parity.Odd">奇数</String>
+  <String key="Parity.Even">偶数</String>
+  <String key="Parity.Mark">マーク</String>
+  <String key="Parity.Space">スペース</String>
+  <String key="Line.Low">Low</String>
+  <String key="Line.High">High</String>
+  <String key="Line.Handshake">ハンドシェイク</String>
+  <String key="Port.NotPresent">{0} (存在しません)</String>
+  <String key="Column.Rig">リグ</String>
+  <String key="Column.Name">名前</String>
+  <String key="Column.Type">種類</String>
+  <String key="Column.Port">ポート</String>
+  <String key="Column.Status">状態</String>
+  <String key="Column.Frequency">周波数</String>
+  <String key="Column.Mode">モード</String>
+  <String key="Column.Split">スプリット</String>
+  <String key="Main.RigFilesLoaded">リグファイル {0} 件を読み込みました</String>
+  <String key="Main.RigFilesFaulty">、{0} 件にエラー</String>
+  <String key="Main.ErrorList">エラー一覧...</String>
+  <String key="Main.ActiveRigs">稼働中のリグ: {0} / {1}</String>
+  <String key="Main.Clients">接続中のクライアント: {0}</String>
+  <String key="Button.Ok">&amp;OK</String>
+  <String key="Button.Apply">適用(&amp;A)</String>
+  <String key="Button.Cancel">キャンセル(&amp;C)</String>
+  <String key="Button.Donate">寄付する (PayPal)(&amp;D)...</String>
+  <String key="Donate.Text">MultiRig.Net は私が余暇に開発・保守しており、無料で提供しています。
+このソフトウェアを気に入っていただけましたら、任意でのご支援をいただけると幸いです。</String>
+  <String key="RigFiles.Title">リグファイルマネージャー</String>
+  <String key="RigFiles.Active">有効なリグファイル ({0})</String>
+  <String key="RigFiles.Unused">未使用のリグファイル ({0})</String>
+  <String key="RigFiles.Hint">起動時には有効なリグファイルだけが読み込まれます。数が少ないほど MultiRig.Net の起動が速くなります。</String>
+  <String key="RigFiles.InUse">次のリグファイルはリグで使用中のため、有効のままです:
+{0}</String>
+  <String key="RigFiles.MoveFailed">次のリグファイルを移動できませんでした:
+{0}</String>
+  <String key="Splash.Title">MultiRig.Net を起動しています</String>
+  <String key="Splash.Finishing">完了処理中</String>
+  <String key="About.Title">MultiRig.Net について</String>
+  <String key="About.Version">バージョン {0}  (64 ビット)</String>
+  <String key="About.Credit1">OmniRig © 2003 Alex Shovkoplyas, VE3NEA</String>
+  <String key="About.Credit2">OmniRig 2.1 © 2020 Stephan Andratsch、HB9RYZ の支援による</String>
+  <String key="About.Credit3">MultiRig.Net (C# 移植版) © 2026 Klaus Schrödl, DF6NP</String>
+  <String key="About.License">フリーウェア、ライセンス: GNU General Public License v3 (GPL-3.0-or-later)</String>
+  <String key="Message.ComRegisterFailed">COM サーバーを登録できませんでした:
+{0}</String>
+  <String key="Message.Registered">MultiRig.Net を OmniRig 2.1 互換の COM サーバーとして登録しました:
+{0}</String>
+  <String key="Message.Unregistered">MultiRig.Net の登録を解除しました。</String>
+  <String key="Message.RegisterError">登録に失敗しました:
+{0}</String>
+  <String key="Message.RunAsAdmin">コマンド プロンプトを管理者として実行してください。</String>
+  <String key="Language.ErrorTitle">MultiRig.Net - 言語ファイル</String>
+  <String key="Language.FilesWithErrors">次の言語ファイルにはエラーがあるため読み込まれませんでした:</String>
+  <String key="Language.Fallback">言語「{0}」は利用できません。英語を使用します。</String>
+  <String key="Language.ExportTitle">言語テンプレートのエクスポート</String>
+  <String key="Language.TemplateSaved">言語テンプレートを保存しました:
+{0}
+
+&lt;Language&gt; 行のコードと名前を変更し、テキストを翻訳して、ファイルを Languages フォルダーに保存してください。次回の起動時に読み込まれます。</String>
+</Language>
